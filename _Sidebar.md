@@ -4,3 +4,4 @@
 * deutsch
   * [Seite 1 Themen](Seite-1-themen)
   * [Seite 2 Themen](Seite-2-themen)
+  * [Die lange Geschichte von der Java Entwicklung in Japan](Java-in-japan)

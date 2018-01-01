@@ -1,0 +1,3 @@
+# Die lange Geschichte der Java Entwicklung in Japan
+
+Also vor langer Zeit ...
